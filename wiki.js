@@ -1,6 +1,6 @@
 (function () {
   var root = document.body.dataset.root, lang = document.body.dataset.lang, L = lang === 'tr' ? 1 : 0;
-  var tur = { hero: ['Hero', 'Kahraman'], power: ['Power', 'Güç'], skill: ['Skill', 'Yetenek'], suit: ['Suit', 'Kostüm'], item: ['Item', 'Eşya'], guide: ['Guide', 'Rehber'], place: ['World', 'Dünya'] };
+  var tur = { hero: ['Hero', 'Kahraman'], power: ['Power', 'Güç'], skill: ['Skill', 'Yetenek'], suit: ['Suit', 'Kostüm'], item: ['Item', 'Eşya'], guide: ['Guide', 'Rehber'], place: ['World', 'Dünya'], boss: ['Boss', 'Boss'] };
   var soon = ['page coming', 'yakında'];
 
   // --- arama: Türkçe harf, ek ve küçük yazım hatası fark etmez
